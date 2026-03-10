@@ -1,0 +1,339 @@
+/* =============================================
+   style.css
+   Gary Fung - Polar Bears Website
+   all my css is in here now!! i learned that
+   putting css in a separate file is better practice
+   ============================================= */
+
+body {
+  background-color: #cce8f4;
+  font-family: Nunito, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 5px;
+  text-shadow: 2px 2px 4px #555;
+}
+
+h2 {
+  color: #1a5f7a;
+  font-size: 26px;
+}
+
+p {
+  font-size: 17px;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* the header/banner at the top */
+#top-banner {
+  background-color: #1a5f7a;
+  padding: 30px;
+  text-align: center;
+}
+
+#top-banner p {
+  color: #aaddee;
+  margin: 0;
+  font-size: 16px;
+}
+
+/* navigation bar - i made this myself!! */
+#navbar {
+  background-color: white;
+  display: flex;
+  gap: 0px;
+  justify-content: center;
+  padding: 0;
+  border-bottom: 3px solid #1a5f7a;
+}
+
+#navbar a {
+  color: #1a5f7a;
+  text-decoration: none;
+  padding: 14px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  display: inline-block;
+}
+
+#navbar a:hover {
+  background-color: #cce8f4;
+  /* hover states are so cool */
+}
+
+/* main content area */
+.main-content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 30px;
+}
+
+/* info boxes */
+.info-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  margin: 20px 0;
+  border-left: 6px solid #1a5f7a;
+  /* i saw border-left on a tutorial, looks really cool */
+}
+
+.fact-box {
+  background-color: #1a5f7a;
+  color: white;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.fact-box p {
+  color: white;
+  margin: 5px 0;
+}
+
+.fact-box .big-number {
+  font-size: 52px;
+  font-weight: 800;
+  color: #7dd8f5;
+  line-height: 1;
+}
+
+/* the big polar bear emoji thing at the top, i thought it looked fun */
+#bear-emoji {
+  font-size: 90px;
+  text-align: center;
+  margin: 10px 0 0 0;
+  animation: wave 2s infinite;
+  display: block;
+  /* i just learned animations!! */
+}
+
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(10deg);
+  }
+  30% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* photo section - using placeholder images for now */
+.photo-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.photo-grid img {
+  width: 260px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* section dividers */
+hr {
+  border: none;
+  border-top: 2px dashed #aaddee;
+  margin: 30px 0;
+}
+
+/* quiz section */
+#quiz-section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  margin: 20px 0;
+}
+
+.quiz-option {
+  display: block;
+  background-color: #e8f6fc;
+  border: 2px solid #aaddee;
+  border-radius: 8px;
+  padding: 12px 18px;
+  margin: 8px 0;
+  cursor: pointer;
+  font-family: Nunito, Arial, sans-serif;
+  font-size: 16px;
+  text-align: left;
+  width: 100%;
+  transition: background-color 0.2s;
+  /* buttons!! */
+}
+
+.quiz-option:hover {
+  background-color: #cce8f4;
+}
+
+#quiz-result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  min-height: 28px;
+}
+
+/* name changer */
+#name-section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  margin: 20px 0;
+}
+
+#bear-name-input {
+  padding: 10px 14px;
+  font-size: 16px;
+  font-family: Nunito, Arial, sans-serif;
+  border: 2px solid #aaddee;
+  border-radius: 8px;
+  width: 220px;
+  margin-right: 10px;
+}
+
+#name-btn {
+  padding: 10px 20px;
+  background-color: #1a5f7a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: Nunito, Arial, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#name-btn:hover {
+  background-color: #134a60;
+}
+
+#bear-name-display {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a5f7a;
+  margin-top: 14px;
+  min-height: 28px;
+}
+
+/* counter buttons */
+#counter-section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  margin: 20px 0;
+}
+
+#counter-display {
+  font-size: 54px;
+  font-weight: 800;
+  color: #1a5f7a;
+  margin: 10px 0;
+}
+
+.counter-btn {
+  padding: 10px 24px;
+  font-size: 22px;
+  font-family: Nunito, Arial, sans-serif;
+  font-weight: 800;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 4px;
+}
+
+#btn-plus {
+  background-color: #1a5f7a;
+  color: white;
+}
+#btn-minus {
+  background-color: #aaddee;
+  color: #1a5f7a;
+}
+#btn-reset {
+  background-color: #e8f6fc;
+  color: #555;
+  font-size: 14px;
+}
+
+#counter-message {
+  font-size: 15px;
+  color: #666;
+  margin-top: 8px;
+  font-style: italic;
+  min-height: 22px;
+}
+
+/* colour/theme changer */
+#colour-section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  margin: 20px 0;
+}
+
+.colour-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: Nunito, Arial, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 5px 4px;
+}
+
+/* footer */
+#footer {
+  background-color: #1a5f7a;
+  color: #aaddee;
+  text-align: center;
+  padding: 22px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+#footer a {
+  color: white;
+}
+
+/* a little sticky note i added for fun */
+.sticky-note {
+  background-color: #fffacd;
+  padding: 14px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #555;
+  display: inline-block;
+  margin: 10px 0;
+  transform: rotate(-1.5deg);
+  box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.12);
+  font-style: italic;
+}
+
+/* facts list */
+ul {
+  font-size: 16px;
+  color: #333;
+  line-height: 2;
+}
+
+ul li::marker {
+  color: #1a5f7a;
+}
